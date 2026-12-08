@@ -2,7 +2,7 @@
 layout: project
 title: "MAE3260 Project: System Dynamics Final"
 description: "Final project for MAE 3260 System Dynamics."
-image: "[fill in here]"
+image: assets/images/MEPortfolio/3260/JDPA_Nissan Xtronic CVT.webp
 technologies: [System Dynamics, Control Systems]
 ---
 
