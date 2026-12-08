@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Fluid-Mechanical Dissection
-image: /assets/images/MEPortfolio/3230/FMD.png
+image: assets/images/MEPortfolio/3230/FMD.png
 Technologies: Mechanical Disassembly,Control-Volume Analysis,Fan and Flywheel Analysis,Video Editing
 ---
 
