@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Fluid-Mechanical Dissection
-image:
+image: fa25-portfolio-cph72-git/assets/images/MEPortfolio/3230/FMD.png
 ---
 
 <img src="[fill in here]" alt="Exploded view of the weed wacker" style="float: left; width: 250px; margin: 0 1.5rem 1rem 0; border-radius: 8px;">
