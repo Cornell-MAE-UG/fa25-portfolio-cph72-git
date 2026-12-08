@@ -8,7 +8,7 @@ technologies: [Mechanical Disassembly, Control-Volume Analysis, Fan and Flywheel
 
 <img src="{{ '/assets/images/MEPortfolio/3230/FMD.png' | relative_url }}" alt="Exploded view of the weed wacker" style="float: right; width: 300px; margin-left: 25px; margin-bottom: 15px; border-radius: 8px;">
 
-For MAE 3230 (How Fluid Machines Work) at Cornell, our team took apart a gas-powered weed wacker. We wanted to see how its engine, flywheel, and cooling fan work together as one fluid machine. Each of us owned one subsystem and explained it on camera. Carter and I covered the flywheel and its fan blades.
+For MAE 3230 (How Fluid Machines Work) at Cornell, our team took apart a gas-powered weed wacker. We wanted to see how its engine, flywheel, and cooling fan work together as one fluid machine. Each of us owned one subsystem and explained it on camera. I covered the fluid mechanics and design choices behind its fan blades.
 
 <div style="clear: both;"></div>
 
