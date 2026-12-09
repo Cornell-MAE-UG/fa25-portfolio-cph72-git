@@ -186,6 +186,11 @@ STA means solution treated and aged, a heat treatment that strengthens the alloy
 
 Here $$R = -1$$ means fully reversed loading, where the stress swings between equal tension and compression.
 
+<div class="fig">
+  <img src="{{ "/assets/images/MEPortfolio/3270/material%20assignment.png" | relative_url }}" alt="Ansys material assignment showing Ti-6Al-4V aged" width="360">
+  <p>Ansys Mechanical material assignment: Ti-6Al-4V, aged, applied to all three bodies of the model.</p>
+</div>
+
 ## Hand calculation results
 
 The sweep selected L = 15.5 in, h = 0.50 in and b = 0.25 in. These are standard ¼ in × ½ in bar dimensions.
