@@ -12,7 +12,7 @@ technologies: [MATLAB, Ansys Mechanical, Ansys Granta, Autodesk Fusion]
   .fig img { max-width: 100%; height: auto; border: 1px solid #ccc; border-radius: 8px; }
   .fig p { font-style: italic; margin-top: 8px; }
   .pdf-embed { margin: 20px 0; text-align: center; }
-  .pdf-embed iframe { width: 100%; height: 650px; border: 1px solid #ccc; border-radius: 8px; }
+  .pdf-embed iframe { display: block; width: 100%; aspect-ratio: 1.39; height: auto; border: 1px solid #ccc; border-radius: 8px; background: #fff; }
   main table:not(.design-table):not(.fea-table) { width: 100%; border-collapse: collapse; margin: 18px 0 24px; font-size: 15px; }
   main table:not(.design-table):not(.fea-table) th, main table:not(.design-table):not(.fea-table) td { border: 1px solid #c8ccd6; padding: 8px 12px; vertical-align: top; }
   main table:not(.design-table):not(.fea-table) thead th { background-color: #3f4a6b; color: white; font-weight: 600; }
@@ -225,7 +225,7 @@ I built the design in Autodesk Fusion. The bar is 16.5 in long overall, with the
 The dimensioned drawing shows every key dimension, including the drive size, corner radius and height.
 
 <div class="pdf-embed">
-  <iframe src="{{ "/assets/pdfs/WrenchDrawing.pdf" | relative_url }}" title="Dimensioned torque wrench drawing"></iframe>
+  <iframe src="{{ "/assets/pdfs/WrenchDrawing.pdf" | relative_url }}#view=Fit&navpanes=0" title="Dimensioned torque wrench drawing"></iframe>
   <p><a href="{{ "/assets/pdfs/WrenchDrawing.pdf" | relative_url }}" target="_blank">Open the drawing in a new tab →</a></p>
 </div>
 
