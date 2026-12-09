@@ -11,13 +11,8 @@ technologies: [MATLAB, Ansys Mechanical, Ansys Granta, Autodesk Fusion]
   .fig { text-align: center; margin: 20px 0; }
   .fig img { max-width: 100%; height: auto; border: 1px solid #ccc; border-radius: 8px; }
   .fig p { font-style: italic; margin-top: 8px; }
-  .milestone-links { display: flex; flex-direction: column; gap: 10px; margin: 15px 0; }
-  .milestone-links button { width: fit-content; padding: 8px 14px; border: none; border-radius: 6px; background-color: #3f4a6b; color: white; font-size: 16px; cursor: pointer; }
-  .milestone-links button:hover { background-color: #2f3854; }
-  .modal { display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; overflow: hidden; background-color: rgba(0,0,0,0.65); }
-  .modal-content { position: relative; background-color: white; margin: 3% auto; padding: 20px; width: 85%; height: 85%; border-radius: 8px; }
-  .close { position: absolute; right: 18px; top: 8px; font-size: 32px; font-weight: bold; cursor: pointer; color: #333; }
-  #pdfFrame { width: 100%; height: 95%; border: none; }
+  .pdf-embed { margin: 20px 0; text-align: center; }
+  .pdf-embed iframe { width: 100%; height: 650px; border: 1px solid #ccc; border-radius: 8px; }
   main table:not(.design-table):not(.fea-table) { width: 100%; border-collapse: collapse; margin: 18px 0 24px; font-size: 15px; }
   main table:not(.design-table):not(.fea-table) th, main table:not(.design-table):not(.fea-table) td { border: 1px solid #c8ccd6; padding: 8px 12px; vertical-align: top; }
   main table:not(.design-table):not(.fea-table) thead th { background-color: #3f4a6b; color: white; font-weight: 600; }
@@ -229,15 +224,9 @@ I built the design in Autodesk Fusion. The bar is 16.5 in long overall, with the
 
 The dimensioned drawing shows every key dimension, including the drive size, corner radius and height.
 
-<div class="milestone-links">
-  <button onclick="openPDF('{{ site.baseurl }}/assets/pdfs/WrenchDrawing.pdf')">View Dimensioned Drawing</button>
-</div>
-
-<div id="pdfModal" class="modal">
-  <div class="modal-content">
-    <span class="close" onclick="closePDF()">&times;</span>
-    <iframe id="pdfFrame" src=""></iframe>
-  </div>
+<div class="pdf-embed">
+  <iframe src="{{ "/assets/pdfs/WrenchDrawing.pdf" | relative_url }}" title="Dimensioned torque wrench drawing"></iframe>
+  <p><a href="{{ "/assets/pdfs/WrenchDrawing.pdf" | relative_url }}" target="_blank">Open the drawing in a new tab →</a></p>
 </div>
 
 ## FEM setup: loads and boundary conditions
@@ -361,18 +350,3 @@ Finally, we would learn by doing. Tearing down competing wrenches shows how manu
 Engineering tools, materials and standards keep changing, and every new project raises questions coursework never covered. Software results also need an engineer who knows what the answer should look like. An FEM model with a wrong material or boundary condition still produces a confident-looking result. Only a hand estimate catches the mistake.
 
 We plan to keep learning in three ways. We will take on projects slightly beyond what we already know. We will learn from experienced engineers and technicians. And we will check every tool's output against a hand calculation. When moving into a new field, we will study its standards and its documented failures first.
-
-<script>
-function openPDF(pdfPath) {
-  document.getElementById("pdfFrame").src = pdfPath;
-  document.getElementById("pdfModal").style.display = "block";
-}
-function closePDF() {
-  document.getElementById("pdfFrame").src = "";
-  document.getElementById("pdfModal").style.display = "none";
-}
-window.onclick = function(event) {
-  const modal = document.getElementById("pdfModal");
-  if (event.target === modal) closePDF();
-}
-</script>
