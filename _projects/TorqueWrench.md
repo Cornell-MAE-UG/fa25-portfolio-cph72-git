@@ -35,7 +35,7 @@ technologies: [MATLAB, Ansys Mechanical, Ansys Granta, Autodesk Fusion]
   <p>Final design: bending stress along a 0.25 in by 0.50 in Ti-6Al-4V handle under the rated 600 in-lbf.</p>
 </div>
 
-**Course:** MAE 3270, Mechanical Properties and Performance of Materials, Cornell University, Fall 2026<br>
+**Course:** MAE 3270, Mechanics of Engineering Materials, Cornell University, Fall 2026<br>
 **Partner:** Andrew Peene (each of us submitted our own design)
 
 ---
