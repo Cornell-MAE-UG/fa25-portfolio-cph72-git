@@ -338,36 +338,29 @@ The hand calculation's 0.31 lb counts only the 15.5 in handle. The CAD weight in
 
 **1. What other environmental, economic, safety or aesthetic factors would we consider for a product we planned to sell?**
 
-Several factors outside this project's scope would matter for a real product:
+Several factors outside this project's scope would matter for a real product. The first is drive wear. Titanium galls, meaning its surfaces tear and stick when they slide under pressure, so a titanium drive would wear quickly in steel sockets. A hardened steel drive insert or an anodized coating would solve that. Embodied carbon matters too. Titanium production emits about 27 lb of CO₂ per lb of metal, while 4340 steel emits under 2. A light design narrows that gap, but a steel wrench still has a smaller footprint.
 
-- **Drive wear and galling.** Titanium galls, meaning its surfaces tear and stick when they slide under pressure. A titanium drive would wear quickly in steel sockets. A hardened steel drive insert or an anodized coating would fix that.
-- **Embodied carbon.** Titanium production emits about 27 lb of CO₂ per lb of metal. 4340 steel emits under 2. A light design narrows that gap, but a steel design still has a smaller footprint.
-- **Ergonomics.** The handle needs room past the load point for a grip, and the indicator scale has to be readable at arm's length.
-- **Accuracy and calibration.** Commercial torque tools must stay within published accuracy limits, typically a few percent, over their service life.
-- **Failure mode.** An overloaded wrench should bend visibly before it breaks, so it never fails suddenly in the user's hand.
-- **Corrosion in use.** Hand sweat contains chlorides, and titanium is susceptible to stress corrosion cracking in chlorides.
-- **Finish and color.** Anodizing gives titanium durable color options that help a product stand out.
+Safety and usability raise their own questions. An overloaded wrench should bend visibly before it breaks, so it never fails suddenly in the user's hand. Commercial torque tools must also stay within published accuracy limits, typically a few percent, over their service life. The handle needs room past the load point for a grip, and the indicator scale has to be readable at arm's length. Hand sweat contains chlorides, and titanium is susceptible to stress corrosion cracking in chlorides. Finally, anodizing gives titanium durable color options that help a product stand out.
 
 **2. What additional knowledge and skills would we need to fully design, cost and manufacture this wrench?**
 
-- **Real fatigue data at $$10^5$$ cycles**, plus notch sensitivity, to size a fillet at the drive with confidence.
-- **Converged FEM practice**, including mesh refinement studies and modeling fillets and contact between parts.
-- **Titanium manufacturing**, including machining parameters, solution treating and aging, and anodizing.
-- **Cost estimation** that covers machining time, tooling wear, finishing and production quantity, not just raw material.
-- **Tolerancing and standards.** That includes geometric dimensioning and tolerancing (GD&T) for the drive fit. It also includes the American Society of Mechanical Engineers (ASME) and International Organization for Standardization (ISO) standards for square drives and hand torque tools.
-- **Testing**: strain gauge measurements, calibration against a reference standard and physical fatigue tests.
+The design itself needs better data and analysis. We would need real fatigue data at $$10^5$$ cycles, plus notch sensitivity, to size a fillet at the drive with confidence. We would also need converged FEM practice, including mesh refinement studies and modeling of fillets and contact between parts.
+
+Building and selling the wrench requires a different set of skills. Titanium manufacturing involves its own machining parameters, solution treating and aging, and anodizing. A real cost estimate must cover machining time, tooling wear, finishing and production quantity, not just raw material. The drive fit calls for geometric dimensioning and tolerancing (GD&T). The product must also meet the American Society of Mechanical Engineers (ASME) and International Organization for Standardization (ISO) standards for square drives and hand torque tools. Proving all of this takes testing: strain gauge measurements, calibration against a reference standard and physical fatigue tests.
 
 **3. Beyond Google and AI, how would we acquire this knowledge if our jobs depended on it?**
 
-- **Experienced people.** Machinists, manufacturing engineers and supplier application engineers know practical limits that datasheets leave out. Professors and industry mentors can point to the right references quickly.
-- **Primary references.** The published torque tool standards define accuracy and drive dimensions. The Metallic Materials Properties Development and Standardization (MMPDS) handbook gives certified design values for aerospace alloys. Textbooks such as Shigley's and the Machinery's Handbook cover design methods and shop practice.
-- **Hands-on work.** Tearing down competing wrenches shows how manufacturers solve the same problems. Machining and testing prototypes to failure settles anything the references leave open.
+We would start with experienced people. Machinists, manufacturing engineers and supplier application engineers know practical limits that datasheets leave out. Professors and industry mentors can point to the right references quickly.
+
+Next we would go to primary references. The published torque tool standards define accuracy and drive dimensions. The Metallic Materials Properties Development and Standardization (MMPDS) handbook gives certified design values for aerospace alloys. Textbooks such as Shigley's and the Machinery's Handbook cover design methods and shop practice.
+
+Finally, we would learn by doing. Tearing down competing wrenches shows how manufacturers solve the same problems. Machining prototypes and testing them to failure settles anything the references leave open.
 
 **4. Why is lifelong learning essential for engineers, and how do we envision approaching it?**
 
 Engineering tools, materials and standards keep changing, and every new project raises questions coursework never covered. Software results also need an engineer who knows what the answer should look like. An FEM model with a wrong material or boundary condition still produces a confident-looking result. Only a hand estimate catches the mistake.
 
-We plan to keep learning in three ways. We'll take on projects slightly beyond what we already know. We'll learn from experienced engineers and technicians. And we'll check every tool's output against a hand calculation. When moving into a new field, we'll study its standards and its documented failures first.
+We plan to keep learning in three ways. We will take on projects slightly beyond what we already know. We will learn from experienced engineers and technicians. And we will check every tool's output against a hand calculation. When moving into a new field, we will study its standards and its documented failures first.
 
 <script>
 function openPDF(pdfPath) {
