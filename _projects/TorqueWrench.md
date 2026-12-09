@@ -35,7 +35,7 @@ technologies: [MATLAB, Ansys Mechanical, Ansys Granta, Autodesk Fusion]
   <p>Final design: bending stress along a 0.25 in by 0.50 in Ti-6Al-4V handle under the rated 600 in-lbf.</p>
 </div>
 
-**Course:** MAE 3270, Mechanics of Engineering Materials, Cornell University, Fall 2026<br>
+**Course:** MAE 3270, Mechanical Properties and Performance of Materials, Cornell University, Fall 2026<br>
 **Partner:** Andrew Peene (each of us submitted our own design)
 
 ---
@@ -221,6 +221,13 @@ $$
 ## CAD model
 
 I built the design in Autodesk Fusion. The bar is 16.5 in long overall, with the drive center 15.5 in from the load point.
+
+<div class="fig">
+  <img src="{{ "/assets/images/MEPortfolio/3270/cad_ss.png" | relative_url }}" alt="Isometric view of the torque wrench CAD model" width="700">
+  <p>Isometric view of the Fusion model: a 0.25 in by 0.50 in Ti-6Al-4V bar with the 3/8 in square drive near one end.</p>
+</div>
+
+The dimensioned drawing shows every key dimension, including the drive size, corner radius and height.
 
 <div class="milestone-links">
   <button onclick="openPDF('{{ site.baseurl }}/assets/pdfs/WrenchDrawing.pdf')">View Dimensioned Drawing</button>
